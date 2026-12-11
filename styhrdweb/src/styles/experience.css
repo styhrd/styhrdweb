@@ -1,0 +1,93 @@
+/* Experience: editorial career story, scoped to this route only. */
+#mc-editorial .exp-page{--exp-accent:#85c7b5;--exp-line:#30403b;--exp-surface:#1a2320;display:grid;gap:60px;min-width:0;}
+#mc-editorial .exp-page h1,#mc-editorial .exp-page h2,#mc-editorial .exp-page h3,#mc-editorial .exp-page p{margin:0;}
+#mc-editorial .exp-page p{line-height:1.7;color:var(--mp-muted);}
+#mc-editorial .exp-page p.teal-eyebrow{color:var(--exp-accent);line-height:1.5;}
+#mc-editorial .exp-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(220px,.75fr);gap:clamp(24px,5vw,72px);align-items:end;padding:18px 0 0;}
+#mc-editorial .exp-hero h1{font-size:clamp(42px,6vw,82px);line-height:1.02;letter-spacing:-.065em;margin:20px 0;}
+#mc-editorial .exp-hero h1 span{color:var(--exp-accent);}
+#mc-editorial .exp-lead{max-width:630px;font-size:17px;}
+#mc-editorial .exp-current{display:grid;gap:9px;padding:25px;border:1px solid var(--exp-line);border-radius:9px;background:var(--exp-surface);}
+#mc-editorial .exp-current .mc-icon{width:30px;height:30px;color:var(--exp-accent);margin:12px 0 4px;}
+#mc-editorial .exp-current h2{font-size:29px;letter-spacing:-.04em;}
+#mc-editorial .exp-current strong{font-size:14px;font-weight:600;margin-top:10px;}
+#mc-editorial .exp-current small{font-size:12px;color:var(--mp-muted);}
+#mc-editorial .exp-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--exp-line);padding:24px 0;}
+#mc-editorial .exp-metrics>div{padding:0 24px;border-left:1px solid var(--exp-line);display:grid;gap:5px;}
+#mc-editorial .exp-metrics>div:first-child{border:0;padding-left:0;}
+#mc-editorial .exp-metrics strong{font-size:clamp(32px,4vw,48px);letter-spacing:-.06em;line-height:1.1;color:var(--exp-accent);}
+#mc-editorial .exp-metrics h3{font-size:15px;}
+#mc-editorial .exp-metrics p{font-size:12px;}
+#mc-editorial .exp-section>h2,#mc-editorial .exp-end h2{font-size:clamp(27px,3.6vw,44px);letter-spacing:-.045em;line-height:1.15;margin:10px 0 24px;}
+#mc-editorial .exp-company{display:grid;grid-template-columns:clamp(180px,19%,220px) minmax(0,1fr);gap:24px;border-top:1px solid var(--exp-line);padding:26px 0 12px;}
+#mc-editorial .exp-company-label{display:flex;align-items:flex-start;gap:12px;}
+#mc-editorial .exp-company-mark{display:grid;place-items:center;flex:0 0 42px;height:42px;border:1px solid var(--exp-line);border-radius:7px;background:var(--exp-surface);font-weight:700;color:var(--exp-accent);}
+#mc-editorial .exp-company-label h3{font-size:17px;line-height:1.4;}
+#mc-editorial .exp-company-label p{font-size:12px;}
+#mc-editorial .exp-track{border-left:1px solid var(--exp-line);padding-left:24px;}
+#mc-editorial .exp-track article{position:relative;display:grid;gap:10px;padding-bottom:28px;}
+#mc-editorial .exp-track article:before{content:'';position:absolute;left:-29px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--exp-accent);}
+#mc-editorial .exp-track article:last-child{padding-bottom:10px;}
+#mc-editorial .exp-track .exp-date{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font:12px/1.6 ui-monospace,monospace;color:var(--exp-accent);}
+#mc-editorial .exp-active{border:1px solid var(--exp-line);padding:2px 8px;border-radius:20px;font:11px/1.5 system-ui,sans-serif;}
+#mc-editorial .exp-track h3{font-size:22px;line-height:1.3;letter-spacing:-.025em;}
+#mc-editorial .exp-track p{font-size:15px;}
+#mc-editorial .exp-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:1px solid var(--exp-line);}
+#mc-editorial .exp-areas article{display:flex;flex-direction:column;gap:12px;padding:25px;min-width:0;}
+#mc-editorial .exp-areas article:nth-child(odd){padding-left:0;border-right:1px solid var(--exp-line);}
+#mc-editorial .exp-areas article:nth-child(-n+2){border-bottom:1px solid var(--exp-line);}
+#mc-editorial .exp-area-top{display:flex;justify-content:space-between;align-items:center;color:var(--exp-accent);}
+#mc-editorial .exp-area-top .mc-icon{width:27px;height:27px;}
+#mc-editorial .exp-area-top span{font:11px ui-monospace,monospace;color:var(--mp-muted);}
+#mc-editorial .exp-areas h3,#mc-editorial .exp-contributions h3{font-size:20px;letter-spacing:-.025em;line-height:1.35;}
+#mc-editorial .exp-areas p,#mc-editorial .exp-contributions p{font-size:14px;}
+#mc-editorial .exp-areas ul{margin:0;padding-left:18px;color:var(--mp-muted);font-size:13px;line-height:1.8;}
+#mc-editorial .exp-areas a,#mc-editorial .exp-contributions a{font-size:13px;font-weight:600;color:var(--exp-accent);margin-top:auto;padding-top:8px;width:fit-content;}
+#mc-editorial .exp-contributions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+#mc-editorial .exp-contributions article{display:flex;flex-direction:column;gap:12px;padding:22px;background:var(--exp-surface);border:1px solid var(--exp-line);border-radius:9px;min-width:0;}
+#mc-editorial .exp-contributions article>span{font:10px/1.6 ui-monospace,monospace;color:var(--exp-accent);letter-spacing:.05em;}
+#mc-editorial .exp-end{display:flex;align-items:center;justify-content:space-between;gap:24px;border-block:1px solid var(--exp-line);padding:28px 0;}
+#mc-editorial .exp-end h2{margin-bottom:10px;}
+#mc-editorial .exp-end .teal-actions{margin:0;flex-shrink:0;}
+#mc-editorial .exp-page a:focus-visible{outline:2px solid var(--exp-accent);outline-offset:4px;}
+@media(prefers-reduced-motion:no-preference){#mc-editorial .exp-hero>div,#mc-editorial .exp-current{animation:refined-enter .55s ease both;}#mc-editorial .exp-current{animation-delay:.12s;}#mc-editorial .exp-contributions article{transition:border-color .2s;}#mc-editorial .exp-contributions article:hover{border-color:var(--exp-accent);}}
+@media(max-width:900px){#mc-editorial .exp-page{gap:46px;}#mc-editorial .exp-contributions{grid-template-columns:repeat(2,minmax(0,1fr));}#mc-editorial .exp-company{gap:20px;}}
+@media(max-width:620px){#mc-editorial .exp-page{gap:36px;}#mc-editorial .exp-hero,#mc-editorial .exp-company,#mc-editorial .exp-areas,#mc-editorial .exp-contributions,#mc-editorial .exp-metrics{grid-template-columns:1fr;}#mc-editorial .exp-hero{padding-top:4px;}#mc-editorial .exp-hero h1{font-size:clamp(40px,10vw,62px);}#mc-editorial .exp-lead{font-size:15px;}#mc-editorial .exp-metrics{padding:0;}#mc-editorial .exp-metrics>div,#mc-editorial .exp-metrics>div:first-child{padding:16px 0;border:0;border-bottom:1px solid var(--exp-line);}#mc-editorial .exp-metrics>div:last-child{border-bottom:0;}#mc-editorial .exp-track{margin-left:4px;}#mc-editorial .exp-areas article,#mc-editorial .exp-areas article:nth-child(odd){padding:20px 0;border-right:0;border-bottom:1px solid var(--exp-line);}#mc-editorial .exp-areas article:last-child{border-bottom:0;}#mc-editorial .exp-end{align-items:flex-start;flex-direction:column;}#mc-editorial .exp-end .teal-actions{width:100%;}}
+
+/* Career-stage achievements: scoped to Experience. */
+#mc-editorial .exp-journey-intro{margin:-10px 0 24px;font-size:15px;max-width:650px;}
+#mc-editorial .exp-track .exp-stage{gap:13px;padding-bottom:38px;}
+#mc-editorial .exp-track .exp-stage+.exp-stage{padding-top:24px;border-top:1px solid var(--exp-line);}
+#mc-editorial .exp-track .exp-stage+.exp-stage:before{top:30px;}
+#mc-editorial .exp-stage h4{margin:8px 0 0;font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase;color:var(--exp-accent);}
+#mc-editorial .exp-role-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:18px;background:var(--exp-surface);border:1px solid var(--exp-line);border-radius:8px;margin:4px 0;}
+#mc-editorial .exp-role-metrics>div{display:grid;align-content:start;gap:5px;min-width:0;}
+#mc-editorial .exp-role-metrics strong{font-size:clamp(26px,3vw,38px);line-height:1.1;letter-spacing:-.055em;color:var(--exp-accent);}
+#mc-editorial .exp-role-metrics span{font-size:12px;line-height:1.5;color:var(--mp-muted);}
+#mc-editorial .exp-achievements{list-style:none;padding:0;margin:0;display:grid;gap:13px;}
+#mc-editorial .exp-achievements li{position:relative;padding-left:19px;display:grid;gap:3px;}
+#mc-editorial .exp-achievements li:before{content:'';position:absolute;left:0;top:7px;width:7px;height:4px;border-left:1.5px solid var(--exp-accent);border-bottom:1.5px solid var(--exp-accent);transform:rotate(-45deg);}
+#mc-editorial .exp-achievements strong{font-size:14px;font-weight:600;line-height:1.5;}
+#mc-editorial .exp-achievements span{font-size:14px;line-height:1.65;color:var(--mp-muted);}
+#mc-editorial .exp-milestone{display:flex;align-items:flex-start;gap:12px;padding:16px;border-left:2px solid var(--exp-accent);background:var(--exp-surface);margin-top:8px;}
+#mc-editorial .exp-milestone .mc-icon{width:22px;height:22px;flex-shrink:0;color:var(--exp-accent);}
+#mc-editorial .exp-milestone strong{font-size:14px;}
+#mc-editorial .exp-milestone p{font-size:13px;}
+#mc-editorial .exp-role-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:4px;}
+#mc-editorial .exp-role-links a{font-size:13px;color:var(--exp-accent);font-weight:600;}
+#mc-editorial .exp-independent{grid-template-columns:repeat(2,minmax(0,1fr));}
+@media(max-width:620px){#mc-editorial .exp-independent{grid-template-columns:1fr;}#mc-editorial .exp-role-metrics{padding:12px;gap:8px;}#mc-editorial .exp-role-metrics strong{font-size:26px;}#mc-editorial .exp-role-metrics span{font-size:11px;}#mc-editorial .exp-track .exp-stage{padding-bottom:26px;}}
+@media(max-width:350px){#mc-editorial .exp-role-metrics{grid-template-columns:1fr;}}
+
+/* Experience opens directly on the career timeline. */
+#mc-editorial .exp-journey-first>h1{font-size:clamp(32px,4.5vw,52px);letter-spacing:-.045em;line-height:1.15;margin:10px 0 16px;}
+
+/* Compact company rail: prioritize the role and achievement content. */
+#mc-editorial .exp-company-label{min-width:0;gap:10px;}
+#mc-editorial .exp-company-label>div{min-width:0;}
+#mc-editorial .exp-company-label h3{font-size:15px;overflow-wrap:break-word;}
+#mc-editorial .exp-company-mark{flex-basis:36px;height:36px;}
+#mc-editorial .exp-track{min-width:0;}
+#mc-editorial .exp-page .exp-journey-intro{margin-bottom:24px;}
+@media(max-width:760px){#mc-editorial .exp-company{grid-template-columns:minmax(0,1fr);gap:20px;}#mc-editorial .exp-track{margin-left:4px;}}
+

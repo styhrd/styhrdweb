@@ -1,0 +1,4 @@
+import React from 'react';
+import { nav, link, resume } from '../config/site';
+
+export function TopNav({path,open,setOpen}) {return <header className="teal-header"><div className="teal-nav-inner"><a className="teal-brand" href="/" aria-label="Miguel Caparas home" onClick={()=>setOpen(false)}>mc<span>.</span></a><button className="teal-menu" aria-expanded={open} aria-controls="teal-nav" onClick={()=>setOpen(!open)}>{open?'Close':'Menu'}</button><nav id="teal-nav" className={open?'is-open':''} aria-label="Main navigation">{nav.map(([url,name])=><a key={url} href={link(url)} onClick={()=>setOpen(false)} aria-current={path===url||(url!=='/'&&path.startsWith(url+'/'))?'page':undefined}>{name==='Stack'?'Toolkit':name==='Blog'?'Notes':name}</a>)}<a className="teal-resume" href={resume} download>Résumé</a></nav></div></header>}

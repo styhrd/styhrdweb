@@ -1,0 +1,18 @@
+{
+  "origin": "https://miguelcaparas.com",
+  "image": "/assets/social-preview.png",
+  "pages": {
+    "/": {"title":"Miguel Caparas | IT Management & Systems Implementation","description":"Miguel Caparas — IT Manager and Systems Implementation Lead. Explore my work in technology operations, business intelligence, software development and AI-assisted workflows.","socialTitle":"Miguel Caparas | I make IT work."},
+    "/experience": {"title":"Professional Experience | Miguel Caparas","description":"Explore my career progression from JavaScript development to IT management, systems implementation, business intelligence and technology operations."},
+    "/projects": {"title":"Systems & Technology Projects | Miguel Caparas","description":"Explore professional systems implementations, independent software development, business intelligence and personal technology projects."},
+    "/projects/inventory-sales": {"title":"Inventory & Sales Management System | Miguel Caparas","description":"An independently developed and deployed inventory and sales system for an established auto and motorcycle parts business, from requirements to rollout."},
+    "/projects/collo": {"title":"Property Management System Implementation | Miguel Caparas","description":"A third-party property management platform implementation covering vendor coordination, data migration, training and rollout."},
+    "/projects/analytics": {"title":"Business Intelligence & Executive Reporting | Miguel Caparas","description":"AI-assisted data preparation, executive reporting, occupancy forecasting and business intelligence for operational decisions."},
+    "/projects/gastos": {"title":"Gastos — Personal Finance Application | Miguel Caparas","description":"A mobile-first personal finance application designed and developed independently to connect budgets, savings, spending and financial commitments."},
+    "/toolkit": {"title":"Technical Skills & AI Learning | Miguel Caparas","description":"Explore my IT management, systems delivery, software development and analytics capabilities, and ongoing learning in generative AI."},
+    "/notes": {"title":"Technology & Business Notes | Miguel Caparas","description":"Notes on technology, business systems, projects and continuous learning.","noindex":true},
+    "/credentials": {"title":"Education & Certifications | Miguel Caparas","description":"B.S. Information Technology, Magna Cum Laude, Mapua University, and Professional Scrum Master I certification."},
+    "/contact": {"title":"Contact Miguel Caparas","description":"Connect with Miguel Caparas for professional opportunities, business systems projects and technology collaborations."}
+  },
+  "aliases": {"/stack":"/toolkit","/blog":"/notes","/projects/bosing":"/projects/inventory-sales"}
+}

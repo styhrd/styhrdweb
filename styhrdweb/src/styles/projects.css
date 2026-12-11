@@ -1,0 +1,16 @@
+/* Project index: compact, image-free case study teasers. */
+#mc-editorial .project-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch;}
+#mc-editorial .project-index .project-entry{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:24px;border:1px solid var(--mp-line);border-radius:10px;background:var(--mp-surface);color:var(--mp-text);text-decoration:none;transition:border-color .2s,background .2s;}
+#mc-editorial .project-index .project-entry:hover{border-color:var(--mp-blue);background:#202927;}
+#mc-editorial .project-index .project-entry:focus-visible{outline:2px solid var(--mp-blue);outline-offset:4px;}
+#mc-editorial .project-entry-category{display:flex;align-items:center;gap:8px;color:var(--mp-blue);font:11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.04em;}
+#mc-editorial .project-entry-category .mc-icon{width:19px;height:19px;flex:none;}
+#mc-editorial .project-entry h2{font-size:clamp(20px,2vw,25px);line-height:1.25;letter-spacing:-.025em;margin:0;color:var(--mp-text);}
+#mc-editorial .project-entry p.project-entry-summary{font-size:15px;line-height:1.6;margin:0;color:var(--mp-muted);}
+#mc-editorial .project-entry-highlights{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;padding:0;margin:0 0 5px;color:var(--mp-text);font-size:12px;line-height:1.5;}
+#mc-editorial .project-entry-highlights li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--mp-blue);margin-right:7px;vertical-align:middle;}
+#mc-editorial .project-entry-link{display:inline-block;color:var(--mp-blue);font-size:13px;font-weight:600;margin-top:auto;padding-top:4px;}
+#mc-editorial .project-entry:hover .project-entry-link{text-decoration:underline;text-underline-offset:4px;}
+@media(max-width:760px){#mc-editorial .project-index{grid-template-columns:1fr;gap:14px;}#mc-editorial .project-index .project-entry{padding:19px;}}
+@media(prefers-reduced-motion:reduce){#mc-editorial .project-index .project-entry{transition:none;}}
+
